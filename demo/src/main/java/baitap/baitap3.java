@@ -1,5 +1,4 @@
 package baitap;
 
-public class baitap3 {
-
+public class baitap3 {    
 }
